@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Fair Schedule</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+    h1 {
+      color: #b30000;
+    }
+    h2 {
+      margin-top: 30px;
+      color: #333;
+    }
+    ul {
+      margin-left: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<h1>Fair Schedule</h1>
+
+<h2>List 1</h2>
+<ul>
+  <li>June 14 – Toronto – 10:00 AM to 6:00 PM</li>
+  <li>June 15 – Toronto – 10:00 AM to 6:00 PM</li>
+</ul>
+
+<h2>List 2</h2>
+<ul>
+  <li>June 21 – Hamilton – 11:00 AM to 7:00 PM</li>
+  <li>June 22 – Hamilton – 11:00 AM to 7:00 PM</li>
+</ul>
+
+<h2>List 3</h2>
+<ul>
+  <li>June 28 – Mississauga – 12:00 PM to 8:00 PM</li>
+</ul>
+
+<h2>List 4</h2>
+<ul>
+  <li>July 5 – Brampton – 12:00 PM to 8:00 PM</li>
+</ul>
+
+<h2>List 5</h2>
+<ul>
+  <li>July 12 – Oshawa – 10:00 AM to 6:00 PM</li>
+</ul>
+
+<h2>List 6</h2>
+<ul>
+  <li>July 19 – Guelph – 11:00 AM to 7:00 PM</li>
+</ul>
+
+<h2>List 7</h2>
+<ul>
+  <li>July 26 – Kitchener – 12:00 PM to 8:00 PM</li>
+</ul>
+
+<h2>List 8</h2>
+<ul>
+  <li>August 2 – Waterloo – 12:00 PM to 8:00 PM</li>
+</ul>
+
+<h2>List 9</h2>
+<ul>
+  <li>August 9 – Cambridge – 11:00 AM to 7:00 PM</li>
+</ul>
+
+<h2>List 10</h2>
+<ul>
+  <li>August 16 – London – 10:00 AM to 6:00 PM</li>
+</ul>
+
+</body>
+</html>
